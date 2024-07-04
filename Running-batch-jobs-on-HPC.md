@@ -9,8 +9,8 @@ The following Slurm job script generates FFTW wisdom files for a given transform
 in both forward and backward directions for a range of dimensions with a fixed ratio
 amongst the 3-d dimensions.
 
-```
-#!/bin/bash
+```sh
+#!/usr/bin/env bash
 
 # @file fftw-age.sh
 # @brief Run fftw-age in parallel.
